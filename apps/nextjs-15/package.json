@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@vercel/analytics": "workspace:^",
-    "next": "15.1.9",
+    "next": "15.5.15",
     "react": "19.2.1",
     "react-dom": "19.2.1"
   },
